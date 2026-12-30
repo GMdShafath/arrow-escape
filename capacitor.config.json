@@ -1,0 +1,7 @@
+{
+  "appId": "com.arrowx.brainescape",
+  "appName": "ArrowX",
+  "webDir": "dist",
+  "backgroundColor": "#ffffff",
+  "android": { "allowMixedContent": false }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-output/
+server/data/
+release/
+*.keystore
+android/keystore.properties
+.env*.local
+
+# Kotlin and logs
+.kotlin/
+*.log
